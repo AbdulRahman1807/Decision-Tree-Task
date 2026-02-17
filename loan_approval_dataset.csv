@@ -1,0 +1,7 @@
+Age,Income,Credit_Score,Loan_Amount,Employment_Type,Dependents,Loan_Status
+25,30000,650,200000,Salaried,1,0
+40,80000,720,500000,Self-Employed,2,1
+35,50000,680,300000,Salaried,3,1
+50,90000,750,600000,Business,2,1
+28,40000,660,250000,Salaried,0,0
+45,75000,710,450000,Self-Employed,1,1
